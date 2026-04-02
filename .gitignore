@@ -1,0 +1,23 @@
+.idea/
+
+# Local virtual environment created in the project root
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# Runtime artifacts
+workspace/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+请生成doc/workPrompt3文件，在其中说明现在已有的的工作内容，并结合copilot_prompt.md指出下一阶段的工作
+请参照doc/workPrompt4文件，了解现在已有的工作内容，并进行下一步开发

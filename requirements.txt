@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-openai
+pydantic>=2
+pytest
+ruff
+bandit
+anyio
+tenacity
+rich
+python-dotenv
